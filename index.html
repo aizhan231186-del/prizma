@@ -308,6 +308,10 @@ card.onclick=()=>{
         window.location.href="reflect.html";
         return;
     }
+    if(t[1]==="SCORE"){
+        window.location.href="score.html";
+        return;
+    }
     document.getElementById("detailTitle").textContent="PRIZMA "+t[1];
     document.getElementById("detailText").textContent=t[2];
     dialog.showModal();
